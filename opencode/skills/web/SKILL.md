@@ -11,7 +11,7 @@ description: A skill about my web dev conventions and best practices.
 ## Svelte
 
 ### Best Practices
-- Use the following package: https://github.com/MordechaiHadad/sveltlana for creating svelte components, you can download specific components using: `bunx sveltlana list`
+- Use the following package: https://github.com/MordechaiHadad/sveltlana for creating svelte components, you can download specific components using: `bunx sveltlana list`, always install via `bunx` command when installing components.
 
 ### Package Management
 - For new projects, prefer using `bun` for package management and runtime, for existing projects look for a lock file and determine whenever to use bun or node + npm.
